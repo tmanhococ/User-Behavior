@@ -1,0 +1,8 @@
+How to Validate
+1. Install All Dependencies:
+        pip install -r requirements.txt
+2. Run the Program:
+        python3 validate.py --prediction_file 'pre.xlsx' --label_file 'true.xlsx'
+
+You can change the prediction_file and label_file flags to specify your target files. For example:
+        python3 validate.py --prediction_file '/home/dev/project/HAMIC/A/pre.xlsx' --label_file '/home/dev/project/HAMIC/A/true.xlsx'
